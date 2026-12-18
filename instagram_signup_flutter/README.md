@@ -27,5 +27,4 @@ A beginner-friendly Flutter assignment project that recreates an Instagram-inspi
 - Enter `test@gmail.com` with otherwise valid details to see **User already exists**.
 - Enter a different valid email, such as `raffay@example.com`, and use a password of at least 8 characters to see the success dialog.
 
-## Important
-This assignment uses a hardcoded list to simulate a database. It does not create a real account or store user information.
+
